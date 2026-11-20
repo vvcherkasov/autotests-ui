@@ -1,0 +1,30 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="false" level="WARNING" enabled_by_default="false">
+      <option name="ignoredPackages">
+        <list>
+          <option value="allure-pytest" />
+          <option value="email-validator" />
+          <option value="Faker" />
+          <option value="httpx" />
+          <option value="jsonschema" />
+          <option value="pydantic" />
+          <option value="pydantic-settings" />
+          <option value="pytest" />
+          <option value="pytest-rerunfailures" />
+          <option value="pytest-xdist" />
+          <option value="swagger-coverage-tool" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyUnresolvedReferencesInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredIdentifiers">
+        <list>
+          <option value="tests.conftest.function_user.*" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="YAMLSchemaValidation" enabled="false" level="WARNING" enabled_by_default="false" />
+  </profile>
+</component>
